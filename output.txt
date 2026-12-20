@@ -1,0 +1,13 @@
+LAB EQUIPMENT ISSUE KNOWLEDGE-BASED AGENT
+----------------------------------------------------------------------------------------------------------------
+Input                       Expected      Actual        Rule        Reason
+----------------------------------------------------------------------------------------------------------------
+Visitor1, Equipment5        BLOCKED       BLOCKED       R1          Requester is not a Student
+Student1, Equipment1        BLOCKED       BLOCKED       R2          Equipment is damaged
+Student2, Equipment2        BLOCKED       BLOCKED       R3          Supervisor approval has not been given
+Student3, Equipment3        BLOCKED       BLOCKED       R4          No equipment units are available
+Student4, Equipment4        BLOCKED       BLOCKED       R5          Student is not authorized for the equipment's laboratory
+Student5, Equipment5        ALLOWED       ALLOWED       DEFAULT     No blocking rule fired
+Student6, Equipment5        ALLOWED       ALLOWED       DEFAULT     No blocking rule fired
+----------------------------------------------------------------------------------------------------------------
+All test cases passed.

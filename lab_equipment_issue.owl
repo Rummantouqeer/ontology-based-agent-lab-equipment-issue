@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ist="http://ist.edu.pk/lab-equipment-issue.owl#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Equipment3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AvailableEquipment"/>
+    <ist:quantityAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</ist:quantityAvailable>
+    <ist:isDamaged rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ist:isDamaged>
+    <ist:supervisorApproved rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ist:supervisorApproved>
+    <ist:storedIn rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AI_Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#LabEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#authorizedForLab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Student"/>
+    <rdfs:range rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Laboratory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Student3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#RegisteredStudent"/>
+    <ist:studentYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</ist:studentYear>
+    <ist:requestsEquipment rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Equipment3"/>
+    <ist:authorizedForLab rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AI_Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Student2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#RegisteredStudent"/>
+    <ist:studentYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ist:studentYear>
+    <ist:requestsEquipment rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Equipment2"/>
+    <ist:authorizedForLab rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AI_Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#supervisorApproved">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#LabEquipment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Supervisor1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Supervisor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#quantityAvailable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#LabEquipment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#studentYear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Student"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Equipment2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AvailableEquipment"/>
+    <ist:quantityAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ist:quantityAvailable>
+    <ist:isDamaged rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ist:isDamaged>
+    <ist:supervisorApproved rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ist:supervisorApproved>
+    <ist:storedIn rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AI_Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#RegisteredStudent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Student"/>
+    <owl:disjointWith rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#UnregisteredStudent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Chemistry_Lab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Laboratory"/>
+    <ist:labName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chemistry Lab</ist:labName>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#DamagedEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#LabEquipment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Student4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#RegisteredStudent"/>
+    <ist:studentYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</ist:studentYear>
+    <ist:requestsEquipment rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Equipment4"/>
+    <ist:authorizedForLab rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AI_Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Equipment1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#DamagedEquipment"/>
+    <ist:quantityAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ist:quantityAvailable>
+    <ist:isDamaged rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ist:isDamaged>
+    <ist:supervisorApproved rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ist:supervisorApproved>
+    <ist:storedIn rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AI_Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Supervisor2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Supervisor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Student5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#RegisteredStudent"/>
+    <ist:studentYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ist:studentYear>
+    <ist:requestsEquipment rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Equipment5"/>
+    <ist:authorizedForLab rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AI_Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Equipment4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AvailableEquipment"/>
+    <ist:quantityAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</ist:quantityAvailable>
+    <ist:isDamaged rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ist:isDamaged>
+    <ist:supervisorApproved rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ist:supervisorApproved>
+    <ist:storedIn rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Chemistry_Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Student1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#RegisteredStudent"/>
+    <ist:studentYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ist:studentYear>
+    <ist:requestsEquipment rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Equipment1"/>
+    <ist:authorizedForLab rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AI_Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#UnregisteredStudent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Student"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Visitor1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#requestsEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Student"/>
+    <rdfs:range rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#LabEquipment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Equipment5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AvailableEquipment"/>
+    <ist:quantityAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</ist:quantityAvailable>
+    <ist:isDamaged rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ist:isDamaged>
+    <ist:supervisorApproved rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ist:supervisorApproved>
+    <ist:storedIn rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AI_Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Student6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#RegisteredStudent"/>
+    <ist:studentYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</ist:studentYear>
+    <ist:requestsEquipment rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Equipment5"/>
+    <ist:authorizedForLab rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#AI_Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#isDamaged">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#LabEquipment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#labName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Laboratory"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Laboratory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Student">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#AvailableEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#LabEquipment"/>
+    <owl:disjointWith rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#DamagedEquipment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#storedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#LabEquipment"/>
+    <rdfs:range rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Laboratory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#Supervisor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl#AI_Lab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://ist.edu.pk/lab-equipment-issue.owl#Laboratory"/>
+    <ist:labName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Artificial Intelligence Lab</ist:labName>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://ist.edu.pk/lab-equipment-issue.owl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>
